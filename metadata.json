@@ -1,0 +1,7 @@
+{
+  "name": "Is This Eligible? - Harvard Bike Benefit",
+  "description": "An AI assistant to help Harvard employees determine if their bike-related purchases are eligible for the Bike Commuter Benefit program.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
